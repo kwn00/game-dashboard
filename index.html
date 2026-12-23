@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#1e1e2e" />
-    <meta name="description" content="개발자 컨셉 픽셀아트 웹 게임 모음: FRIDAY DEPLOY, CODE FREEZE, HOTFIX RELOAD" />
+    <meta name="description" content="개발자 컨셉 웹 게임 모음: FRIDAY DEPLOY, CODE FREEZE, HOTFIX RELOAD, WEBHOOK, SCOPE CREEP" />
     <title>DEV ARCADE</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css" />
@@ -17,11 +17,14 @@
       <p class="tagline">플레이할 게임을 고르세요</p>
     </header>
 
-    <main class="grid">
+    <main>
+    <section class="section" aria-labelledby="sec-pixel">
+      <h2 id="sec-pixel" class="section__head"><span class="prompt">$ ls games/pixel/</span><span class="section__tag">PIXEL</span></h2>
+      <div class="grid">
       <a class="card" href="https://friday-deploy.onrender.com/" style="--accent: var(--red)">
         <div class="card__thumb"><img src="/thumbs/friday-deploy.svg" alt="FRIDAY DEPLOY 썸네일: 버그 떼에 둘러싸인 개발자" /></div>
         <div class="card__body">
-          <h2 class="card__title">FRIDAY DEPLOY</h2>
+          <h3 class="card__title">FRIDAY DEPLOY</h3>
           <p class="card__desc">금요일 밤 배포, 몰려드는 버그 속에서 살아남는 픽셀아트 서바이버</p>
           <span class="btn">▶ PLAY</span>
         </div>
@@ -30,7 +33,7 @@
       <a class="card" href="https://code-freeze.onrender.com/" style="--accent: var(--blue)">
         <div class="card__thumb"><img src="/thumbs/code-freeze.svg" alt="CODE FREEZE 썸네일: 얼어붙은 서버실" /></div>
         <div class="card__body">
-          <h2 class="card__title">CODE FREEZE</h2>
+          <h3 class="card__title">CODE FREEZE</h3>
           <p class="card__desc">모든 것이 얼어붙은 서버실, 동결 기간을 버텨라</p>
           <span class="btn">▶ PLAY</span>
         </div>
@@ -40,15 +43,40 @@
         <span class="badge">BETA</span>
         <div class="card__thumb"><img src="/thumbs/hotfix-reload.svg" alt="HOTFIX RELOAD 썸네일: 불타는 프로덕션과 새로고침" /></div>
         <div class="card__body">
-          <h2 class="card__title">HOTFIX RELOAD</h2>
+          <h3 class="card__title">HOTFIX RELOAD</h3>
           <p class="card__desc">불타는 프로덕션, 핫픽스하고 다시 리로드</p>
           <span class="btn">▶ PLAY</span>
         </div>
       </a>
+      </div>
+    </section>
+
+    <section class="section section--3d" aria-labelledby="sec-3d">
+      <h2 id="sec-3d" class="section__head"><span class="prompt">$ ls games/3d/</span><span class="section__tag section__tag--3d">3D</span></h2>
+      <div class="grid grid--wide">
+        <a class="card card--hd" href="https://webhook-ecru-nine.vercel.app/" style="--accent: #ff5cf4">
+          <div class="card__thumb"><img src="/thumbs/webhook.jpg" alt="WEBHOOK 썸네일: 네온 도시 옥상 사이로 줄을 걸고 날아가는 주인공" loading="lazy" /></div>
+          <div class="card__body">
+            <h3 class="card__title">WEBHOOK</h3>
+            <p class="card__desc">네온 도시 옥상 사이로 줄을 걸고 날아다니는 그래플링 스피드런. 매일 00시 새로 생기는 도시에서 고스트와 경주하세요</p>
+            <span class="btn">▶ PLAY</span>
+          </div>
+        </a>
+
+        <a class="card card--hd" href="https://scope-creep-alpha.vercel.app/" style="--accent: #ff7a57">
+          <div class="card__thumb"><img src="/thumbs/scope-creep.jpg" alt="SCOPE CREEP 썸네일: 책상 위 글자들이 멀리서 거대해 보이는 사무실" loading="lazy" /></div>
+          <div class="card__body">
+            <h3 class="card__title">SCOPE CREEP</h3>
+            <p class="card__desc">집어 들고, 멀리 보고, 놓으면 거대해진다. 원근 착시 1인칭 퍼즐</p>
+            <span class="btn">▶ PLAY</span>
+          </div>
+        </a>
+      </div>
+    </section>
     </main>
 
     <footer class="foot">
-      <p>※ 서버가 잠들어 있으면 첫 접속에 30초~1분 정도 걸릴 수 있어요</p>
+      <p>※ 픽셀 게임은 서버가 잠들어 있으면 첫 접속에 30초~1분 정도 걸릴 수 있어요</p>
     </footer>
   </body>
 </html>
